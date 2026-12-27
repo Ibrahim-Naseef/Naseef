@@ -49,6 +49,8 @@ YOLOv8-based vehicle number-plate detection system with a Streamlit interface fo
 - Microsoft Certified: Azure Developer Associate (AZ-204)
 - Microsoft Certified: Azure Fundamentals (AZ-900)
 - GitHub Certified: Agentic AI Developer
+- AWS Certified AI Practitioner
+- Claude Certified Developer – Foundations
 
 ## Education
 
@@ -58,6 +60,6 @@ YOLOv8-based vehicle number-plate detection system with a Streamlit interface fo
 
 ## Links
 
-- LinkedIn: [linkedin.com/in/ibrahim-naseef](https://linkedin.com/in/ibrahim-naseef)
+- LinkedIn: [linkedin.com/in/nas-eef](https://www.linkedin.com/in/nas-eef)
 - GitHub: [github.com/ibrahim-naseef](https://github.com/ibrahim-naseef)
 - Email: Ibrahimnaseef19@gmail.com
