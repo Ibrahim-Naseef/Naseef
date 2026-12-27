@@ -313,7 +313,7 @@ function Terminal({ onClose, hideHeader, transferBuffer, transferState }: Termin
           term.writeln(
             "\r\n" +
               [
-                "LinkedIn : https://linkedin.com/in/ibrahim-naseef",
+                "LinkedIn : https://www.linkedin.com/in/nas-eef",
                 "GitHub   : https://github.com/ibrahim-naseef",
                 "Email    : Ibrahimnaseef19@gmail.com",
               ].join("\r\n")

@@ -3,7 +3,7 @@ function Footer() {
     {
       name: "LinkedIn.",
       // TODO: replace with your actual LinkedIn URL
-      href: "https://linkedin.com/in/ibrahim-naseef",
+      href: "https://www.linkedin.com/in/nas-eef",
     },
     {
       name: "Github.",
